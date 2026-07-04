@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Foodie's Corner</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🍽 Foodie's Corner</h1>
+
+<p>Delicious Food • Fresh Ingredients • Fast Delivery</p>
+
+</header>
+
+<section class="controls">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search your favourite food...">
+
+<div class="buttons">
+
+<button onclick="filterFood('all')">All</button>
+
+<button onclick="filterFood('veg')">Veg</button>
+
+<button onclick="filterFood('nonveg')">Non-Veg</button>
+
+<button onclick="filterFood('drink')">Drinks</button>
+
+<button onclick="filterFood('dessert')">Desserts</button>
+
+</div>
+
+</section>
+
+<section
+class="menu"
+id="menu">
+
+<div class="card veg">
+
+<h2>Paneer Butter Masala</h2>
+
+<p>⭐ 4.8</p>
+
+<p>₹220</p>
+
+</div>
+
+<div class="card nonveg">
+
+<h2>Chicken Biryani</h2>
+
+<p>⭐ 4.9</p>
+
+<p>₹280</p>
+
+</div>
+
+<div class="card drink">
+
+<h2>Mango Shake</h2>
+
+<p>⭐ 4.7</p>
+
+<p>₹120</p>
+
+</div>
+
+<div class="card dessert">
+
+<h2>Chocolate Brownie</h2>
+
+<p>⭐ 4.9</p>
+
+<p>₹150</p>
+
+</div>
+
+<div class="card veg">
+
+<h2>Veg Fried Rice</h2>
+
+<p>⭐ 4.6</p>
+
+<p>₹180</p>
+
+</div>
+
+<div class="card nonveg">
+
+<h2>Fish Fry</h2>
+
+<p>⭐ 4.8</p>
+
+<p>₹260</p>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
